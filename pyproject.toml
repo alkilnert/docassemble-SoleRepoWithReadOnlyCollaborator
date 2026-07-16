@@ -1,0 +1,27 @@
+[build-system]
+requires = [
+    "setuptools>=80.9.0",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docassemble.SoleRepoWithReadOnlyCollaborator"
+version = "0.0.1"
+description = "ALKilnSetup tests for a sole repo docassemble package with a collaborator with read-only access"
+readme = "README.md"
+authors = [
+    { name = "", email = "305070483+alkilnert@users.noreply.github.com" },
+]
+dependencies = []
+license = "MIT"
+license-files = [
+    "LICENSE",
+]
+
+[project.urls]
+Homepage = "https://docassemble.org"
+
+[tool.setuptools.packages.find]
+where = [
+    ".",
+]
